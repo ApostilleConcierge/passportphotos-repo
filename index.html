@@ -53,11 +53,11 @@
     a:focus-visible,summary:focus-visible{outline:3px solid #b58b16;outline-offset:5px}
     .wrap{max-width:1256px;width:calc(100% - 112px);margin:0 auto}
     .skip{position:absolute;left:20px;top:-100px;background:white;padding:10px;z-index:20}.skip:focus{top:10px}
-    .site-header{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:22px 0;border-bottom:1px solid var(--line)}
-    .brand{display:block;flex-shrink:0;width:min(760px,58vw)}
-    .brand img{width:100%;height:170px;display:block;object-fit:cover;object-position:center;border-radius:8px;box-shadow:0 8px 22px rgba(1,1,108,.12)}
+    .site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+    .brand{display:block;flex-shrink:0;width:100%}
+    .brand img{width:100%;height:auto;aspect-ratio:3/1;display:block;object-fit:cover;object-position:center;border-radius:8px;box-shadow:0 8px 22px rgba(1,1,108,.12)}
     
-    nav{display:flex;align-items:center;gap:30px;font-size:15px}
+    nav{display:flex;align-items:center;gap:30px;font-size:15px;margin-left:auto}
     nav>a{padding:10px 0}
     nav>a:hover{color:var(--navy)}
     .header-call{font-weight:600;border-bottom:1px solid var(--gold)}
@@ -102,10 +102,10 @@
     .footer-brand{display:flex;align-items:center;gap:20px;min-width:0}.footer-logo{display:block;width:210px;max-width:100%;height:auto;object-fit:contain}.footer-copy{display:flex;flex-direction:column;gap:5px}.footer-copy strong{font-size:1.05rem;color:var(--ink)}.footer-copy span{font-size:.9rem}
     .footer-contact{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px 20px;align-items:center}.footer-contact a{font-size:14px;font-weight:600}.footer-support-image{width:210px;height:72px;object-fit:cover;object-position:center;border-radius:6px;box-shadow:0 5px 14px rgba(1,1,108,.10)}
     .credit{display:none}
-    @media(max-width:1100px){.wrap{width:calc(100% - 64px)}.hero{gap:34px}.brand img{height:145px}nav{gap:22px}}
-    @media(max-width:800px){.wrap{width:calc(100% - 40px)}nav>a:not(.header-call){display:none}.brand{width:min(520px,65vw)}.brand img{height:120px}.hero{gap:26px;padding-top:30px}h1{font-size:47px}.hero-description{font-size:16px}.process{grid-template-columns:1fr 1fr}.faq-heading{align-items:flex-start;flex-direction:column;gap:6px}.faq-grid{grid-template-columns:1fr;gap:12px}}
-    @media(max-width:620px){.wrap{width:calc(100% - 36px)}.site-header{padding:16px 0;gap:12px;align-items:flex-start}.brand{width:min(360px,68vw)}.brand img{height:100px}.header-call{font-size:13px}.hero{grid-template-columns:1fr;gap:25px;padding:28px 0 24px}h1{font-size:45px;letter-spacing:-2px}.hero-description{font-size:16px}.panel-photo{width:88px;height:50px}.process{grid-template-columns:1fr;gap:16px;padding:22px}.site-footer{flex-direction:column}.footer-brand{align-items:flex-start;flex-direction:column}.footer-support-image{width:100%;max-width:320px;height:92px}.footer-contact{justify-content:flex-start}}
-    @media(max-width:360px){.brand{width:min(300px,70vw)}.brand img{height:88px}h1{font-size:40px}.process{grid-template-columns:1fr}}
+    @media(max-width:1100px){.wrap{width:calc(100% - 64px)}.hero{gap:34px}nav{gap:22px}}
+    @media(max-width:800px){.wrap{width:calc(100% - 40px)}nav>a:not(.header-call){display:none}.hero{gap:26px;padding-top:30px}h1{font-size:47px}.hero-description{font-size:16px}.process{grid-template-columns:1fr 1fr}.faq-heading{align-items:flex-start;flex-direction:column;gap:6px}.faq-grid{grid-template-columns:1fr;gap:12px}}
+    @media(max-width:620px){.wrap{width:calc(100% - 36px)}.site-header{padding:16px 0;gap:12px;align-items:flex-start}.header-call{font-size:13px}.hero{grid-template-columns:1fr;gap:25px;padding:28px 0 24px}h1{font-size:45px;letter-spacing:-2px}.hero-description{font-size:16px}.panel-photo{width:88px;height:50px}.process{grid-template-columns:1fr;gap:16px;padding:22px}.site-footer{flex-direction:column}.footer-brand{align-items:flex-start;flex-direction:column}.footer-support-image{width:100%;max-width:320px;height:92px}.footer-contact{justify-content:flex-start}}
+    @media(max-width:360px){h1{font-size:40px}.process{grid-template-columns:1fr}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
   </style>
 </head>
@@ -113,7 +113,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="brand" href="/" aria-label="PassportPhotos.NYC home">
-      <img src="/assets/passportphotos-header.jpg" alt="Passport photo services in NYC — passport and identification photo imagery">
+      <img src="https://raw.githubusercontent.com/ApostilleConcierge/passportphotos-repo/main/assets/passportphotos-header.jpg" alt="Passport photo services in NYC — passport and identification photo imagery">
       
     </a>
     <nav aria-label="Main navigation">
@@ -140,7 +140,7 @@
       <section class="services-panel" id="services" aria-labelledby="services-title">
         <div class="panel-heading">
           <div><p class="eyebrow">THE PHOTO SERVICE APPROACH</p><h2 id="services-title">Simple, professional, convenient</h2></div>
-          <img class="panel-photo" src="/assets/passportphotos-header.jpg" alt="Professional photo session with camera and white background">
+          <img class="panel-photo" src="https://raw.githubusercontent.com/ApostilleConcierge/passportphotos-repo/main/assets/passportphotos-header.jpg" alt="Passport booklet and passport photo prints">
         </div>
         <div class="service-list">
           <article><span class="service-number">01</span><div><h3>U.S. Passport Photos</h3><p>Professional passport-style photos prepared for standard size and white-background requirements.</p></div></article>
@@ -182,7 +182,7 @@
         <span class="credit">Passport image: Markus Winkler / Unsplash</span>
       </div>
     </div>
-    <img class="footer-support-image" src="/assets/passportphotos-header.jpg" alt="Professional passport and ID photo session in a white-background studio"><div class="footer-contact">
+    <img class="footer-support-image" src="https://raw.githubusercontent.com/ApostilleConcierge/passportphotos-repo/main/assets/passportphotos-header.jpg" alt="Passport booklet and passport photographs"><div class="footer-contact">
       <a href="https://www.nycfingerprinting.net/contact" target="_blank" rel="noopener noreferrer">Request service</a>
       <a href="https://www.nycfingerprinting.net/contact" target="_blank" rel="noopener noreferrer">contact@nycfingerprinting.net</a>
       <a href="tel:+17184506898">(718) 450-6898</a>
